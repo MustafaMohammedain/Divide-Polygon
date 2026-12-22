@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.svg" alt="Divide Polygon icon" width="96" height="96" />
+  <img src="assets/icon-animated.svg" alt="Divide Polygon icon" width="96" height="96" />
 </p>
 
 <h1 align="center">Divide Polygon</h1>
