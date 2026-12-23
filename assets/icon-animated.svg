@@ -1,15 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Divide Polygon"><title>Divide Polygon</title><desc>The gray corners form one parcel. Two perpendicular cuts separate the four sections and leave the original mark in view.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Divide Polygon"><title>Divide Polygon</title><desc>Two thin lines divide one continuous parcel into four sections. The outer boundary stays fixed.</desc>
 <style>@media (prefers-reduced-motion:no-preference){
-.m0a0{animation:m0a0 7.2s ease-in-out infinite both;transform-origin:32px 32px;}@keyframes m0a0{0%,40%{transform:scaleX(0)}52%,100%{transform:scaleX(1)}}
-.m0a1{animation:m0a1 7.2s ease-in-out infinite both;transform-origin:32px 32px;}@keyframes m0a1{0%,60%{transform:scaleY(0)}72%,100%{transform:scaleY(1)}}
-.m0a2{animation:m0a2 7.2s ease-in-out infinite both;transform-origin:32px 32px;}@keyframes m0a2{0%,9%,95%,100%{opacity:0}25%,80%{opacity:1}}
-.m0a3{animation:m0a3 7.2s cubic-bezier(.42,0,.18,1) infinite both;transform-origin:32px 32px;}@keyframes m0a3{0%,25%,80%,100%{opacity:1}31%,76%{opacity:0}}
-.m0a4{animation:m0a4 7.2s cubic-bezier(.35,0,.35,1) infinite both;transform-origin:32px 32px;stroke-dasharray:58 75;}@keyframes m0a4{0%,9%{opacity:1;stroke-dashoffset:0}21%{opacity:0;stroke-dashoffset:0}22%,23%{opacity:0;stroke-dashoffset:58}26%{opacity:1}41%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
-.m0a5{animation:m0a5 7.2s cubic-bezier(.35,0,.35,1) infinite both;transform-origin:32px 32px;stroke-dasharray:58 75;}@keyframes m0a5{0%,9%{opacity:1;stroke-dashoffset:0}21%{opacity:0;stroke-dashoffset:0}22%,43%{opacity:0;stroke-dashoffset:58}46%{opacity:1}61%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
-.m0a6{animation:m0a6 7.2s cubic-bezier(.42,0,.18,1) infinite both;transform-origin:32px 32px;}@keyframes m0a6{0%,100%{opacity:1}}
-.m0a7{animation:m0a7 7.2s cubic-bezier(.42,0,.18,1) infinite both;transform-origin:32px 32px;}@keyframes m0a7{0%,100%{opacity:0}}
+.m0a0{animation:m0a0 7.2s ease-in-out infinite both;transform-origin:32px 32px;}@keyframes m0a0{0%,9%,95%,100%{opacity:0}25%,80%{opacity:1}}
+.m0a1{animation:m0a1 7.2s cubic-bezier(.42,0,.18,1) infinite both;transform-origin:32px 32px;}@keyframes m0a1{0%,25%,80%,100%{opacity:1}31%,76%{opacity:0}}
+.m0a2{animation:m0a2 7.2s cubic-bezier(.35,0,.35,1) infinite both;transform-origin:32px 32px;stroke-dasharray:58 75;}@keyframes m0a2{0%,9%{opacity:1;stroke-dashoffset:0;stroke-width:4.8}21%{opacity:0;stroke-dashoffset:0;stroke-width:1.65}22%,23%{opacity:0;stroke-dashoffset:58}26%{opacity:1}41%{opacity:1;stroke-dashoffset:0}80%{stroke-width:1.65}95%,100%{stroke-width:4.8}100%{opacity:1;stroke-dashoffset:0}}
+.m0a3{animation:m0a3 7.2s cubic-bezier(.35,0,.35,1) infinite both;transform-origin:32px 32px;stroke-dasharray:58 75;}@keyframes m0a3{0%,9%{opacity:1;stroke-dashoffset:0;stroke-width:4.8}21%{opacity:0;stroke-dashoffset:0;stroke-width:1.65}22%,43%{opacity:0;stroke-dashoffset:58}46%{opacity:1}61%{opacity:1;stroke-dashoffset:0}80%{stroke-width:1.65}95%,100%{stroke-width:4.8}100%{opacity:1;stroke-dashoffset:0}}
+.m0a4{animation:m0a4 7.2s cubic-bezier(.42,0,.18,1) infinite both;transform-origin:32px 32px;}@keyframes m0a4{0%,100%{opacity:1}}
+.m0a5{animation:m0a5 7.2s cubic-bezier(.42,0,.18,1) infinite both;transform-origin:32px 32px;}@keyframes m0a5{0%,100%{opacity:0}}
 }</style>
-<g class="m0a6" opacity="0"><defs><mask id="m0acuts" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64" style="mask-type:luminance"><rect x="0" y="0" width="64" height="64" rx="0" fill="#fff" /><g class="m0a0"><rect x="25.7" y="0" width="12.6" height="64" rx="0" fill="#000" /></g><g class="m0a1"><rect x="0" y="25.7" width="64" height="12.6" rx="0" fill="#000" /></g></mask></defs><g class="m0a3"><g fill="none" stroke="#b6c0cb" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+<g class="m0a4" opacity="0"><g class="m0a1"><g fill="none" stroke="#b6c0cb" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
     
     <path d="M9 24.5 L14.5 11.5 Q15.5 9.5 18 9.2 L25 8.5"/>
     
@@ -18,8 +16,8 @@
     <path d="M55.5 39.5 L49.5 53.2 Q48.5 55.2 46.2 55.4 L39 55.8"/>
     
     <path d="M25 56.5 L16.8 57 Q14.5 57.1 13.5 54.8 L8.5 41"/>
-  </g></g><g class="m0a2"><g mask="url(#m0acuts)"><path d="M9 24.5 L14.5 11.5 Q15.5 9.5 18 9.2 L25 8.5 L39.5 7.2 L47.5 6.5 Q49.8 6.4 50.8 8.6 L56 22.5 L55.5 39.5 L49.5 53.2 Q48.5 55.2 46.2 55.4 L39 55.8 L25 56.5 L16.8 57 Q14.5 57.1 13.5 54.8 L8.5 41 Z" fill="#b6c0cb" stroke="#b6c0cb" stroke-width="5.2" stroke-linejoin="round" stroke-linecap="round" /></g></g><g class="m0a4"><line x1="32" y1="6.5" x2="32" y2="57.5" stroke="#fa1228" stroke-width="4.8" stroke-linecap="round"/></g><g class="m0a5"><line x1="6.5" y1="32" x2="57.5" y2="31.5" stroke="#fa1228" stroke-width="4.8" stroke-linecap="round"/></g></g>
-<g class="m0a7"><g fill="none" stroke="#b6c0cb" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+  </g></g><g class="m0a0"><path d="M9 24.5 L14.5 11.5 Q15.5 9.5 18 9.2 L25 8.5 L39.5 7.2 L47.5 6.5 Q49.8 6.4 50.8 8.6 L56 22.5 L55.5 39.5 L49.5 53.2 Q48.5 55.2 46.2 55.4 L39 55.8 L25 56.5 L16.8 57 Q14.5 57.1 13.5 54.8 L8.5 41 Z" fill="#b6c0cb" stroke="#b6c0cb" stroke-width="5.2" stroke-linejoin="round" stroke-linecap="round" /></g><g class="m0a2"><line x1="32" y1="6.5" x2="32" y2="57.5" stroke="#fa1228"  stroke-linecap="round"/></g><g class="m0a3"><line x1="6.5" y1="32" x2="57.5" y2="31.5" stroke="#fa1228"  stroke-linecap="round"/></g></g>
+<g class="m0a5"><g fill="none" stroke="#b6c0cb" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
     
     <path d="M9 24.5 L14.5 11.5 Q15.5 9.5 18 9.2 L25 8.5"/>
     
